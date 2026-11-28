@@ -28,7 +28,6 @@ Status is taken from README.md, PROGRESS.md and eval/results.md.
 
 - `docker-compose.yml` does not mount `db/migrations/005_bug_reports.sql`
 - README.md has the `user-flow:end` marker twice
-- `.claude/launch.json`: `api-supabase` runs a script in a temporary session folder
 - Agent: 9 of 36 eval turns miss on tool or arguments (PROGRESS, Fri 27)
 - Search p95 was above the 1.5 s target from the laptop; signed-in timing not measured live
 

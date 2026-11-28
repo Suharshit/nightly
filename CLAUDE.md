@@ -50,7 +50,7 @@ docker compose up -d db                    # local Postgres + pgvector, with mig
 .venv/Scripts/python -m worker.extract --backend groq --limit 300
 .venv/Scripts/python -m worker.embed
 .venv/Scripts/python scripts/check_slugs.py
-.venv/Scripts/python -m uvicorn api.app.main:app --reload --port 8000
+.venv/Scripts/python -m uvicorn api.app.main:app --reload --port 8000   # Supabase; scripts/run_api_local.py uses the Docker DB
 npm --prefix web install
 npm --prefix web run dev                   # http://localhost:3000
 npm --prefix web run typecheck
