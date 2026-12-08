@@ -31,6 +31,13 @@ Status is taken from README.md, PROGRESS.md and eval/results.md.
 - Agent: 9 of 36 eval turns miss on tool or arguments (PROGRESS, Fri 27)
 - Search p95 was above the 1.5 s target from the laptop; signed-in timing not measured live
 
+## Startup validation (from the 8 Dec research, [fresher-hiring-market.md](fresher-hiring-market.md))
+
+- [ ] Owner decides which problem to test first: A (verified skill signal for employers) or B (pooled drives for Tier-2/3 colleges)
+- [ ] Interview 10 recruiters or founders who hire freshers: applications per role, screening time, cost per hire, what they would pay for a trusted shortlist
+- [ ] Interview 5 Tier-2/3 placement officers: recruiters per year, budget, what they pay for today
+- [ ] Ask nightly users which scams, fake or stale jobs they have met
+
 ## Later
 
 - Email digest (cut from this week)
